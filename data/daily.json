@@ -2,20 +2,6 @@
   "range": "daily",
   "series": [
     {
-      "date": "2026-10-11",
-      "label": "10/11",
-      "channels": {
-        "cafe24": 0,
-        "shopby": 0,
-        "musinsa": 0,
-        "ably": 0,
-        "smartstore": 0,
-        "coupang": 0,
-        "kakaostyle": 0
-      },
-      "total": 0
-    },
-    {
       "date": "2026-10-12",
       "label": "10/12",
       "channels": {
@@ -830,6 +816,20 @@
     {
       "date": "2026-12-10",
       "label": "12/10",
+      "channels": {
+        "cafe24": 0,
+        "shopby": 0,
+        "musinsa": 0,
+        "ably": 0,
+        "smartstore": 0,
+        "coupang": 0,
+        "kakaostyle": 0
+      },
+      "total": 0
+    },
+    {
+      "date": "2026-12-11",
+      "label": "12/11",
       "channels": {
         "cafe24": 0,
         "shopby": 0,
